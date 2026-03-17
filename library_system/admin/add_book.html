@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Add Book</title>
+<link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+<!-- HEADER -->
+<div class="header">
+<marquee class="marquee">College Library Management System - Admin Panel</marquee>
+</div>
+
+<!-- CENTER BOX -->
+<div class="center-box">
+
+<h2 class="form-title">Add Book</h2>
+
+<form action="../php/add_book.php" method="POST" class="form-box">
+
+<input type="text" name="title" placeholder="Book Title" class="input-field" required>
+
+<input type="text" name="author" placeholder="Author" class="input-field" required>
+
+<input type="text" name="category" placeholder="Category" class="input-field" required>
+
+<input type="text" name="isbn" placeholder="ISBN" class="input-field" required>
+
+<input type="number" name="quantity" placeholder="Quantity" class="input-field" required>
+
+<button type="submit" class="btn-primary">Add Book</button>
+
+</form>
+
+</div>
+
+</body>
+</html>
